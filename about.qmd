@@ -3,17 +3,6 @@ title: "About"
 image: profile.jpg
 about:
   template: jolla
-  links:
-    - icon: bluesky
-      text: Bluesky
-      href: https://bsky.app/
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com
-    - icon: github
-      text: Github
-      href: https://github.com
-
 ---
 
-About this blog
+Here I write about operations, analytics and whatever I'm learning along the way. You can reach me on [LinkedIn](https://www.linkedin.com/in/mario-carmonarodriguez).
